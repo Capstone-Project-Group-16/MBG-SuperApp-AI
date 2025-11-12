@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 49
+names: ['Alpukat', 'Ayam', 'Ayam Goreng', 'Ayam Panggang', 'Bakso Ayam', 'Bakwan', 'Batagor', 'Bayam', 'Bihun', 'Brokoli', 'Buncis', 'Cap Cay Kuah', 'Daging', 'Daun Singkong', 'Gado Gado', 'Ikan', 'Jagung', 'Kacang Panjang Hijau', 'Kemangi', 'Kerupuk Tenggiri', 'Kubis', 'Martabak Telur', 'Mentimun', 'Mie', 'Nasi', 'Nasi Goreng', 'Nasi Putih', 'Nugget', 'Opor Ayam', 'Pempek', 'Pisang', 'Rendang', 'Roti', 'Sambal Terasi', 'Sate Ayam', 'Sayur Nangka', 'Selada', 'Sosis', 'Soto Ayam', 'Steak Daging Sapi', 'Stoberi', 'Tahu', 'Telur', 'Tempe', 'Terong Balado', 'Tomat', 'Tumis Kangkung', 'Udang', 'Wortel']
+
+roboflow:
+  workspace: test-yr6b8
+  project: food-0yybl-pdqga
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/test-yr6b8/food-0yybl-pdqga/dataset/1
