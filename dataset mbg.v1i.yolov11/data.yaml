@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 57
+names: ['apel', 'ayam_bakar', 'ayam_goreng', 'ayam_suwir', 'bakso', 'bakso_isi', 'bayam', 'biskuit', 'brokoli', 'buncis', 'daging', 'daging_sapi', 'gado_gado', 'ikan', 'ikan_bakar', 'ikan_goreng', 'jagung', 'jeruk', 'kacang_hijau', 'kacang_kedelai', 'kacang_merah', 'kentang', 'kerupuk', 'kol', 'labu', 'lobak', 'lontong', 'mangga', 'mentega', 'mentimun', 'mie', 'minyak nabati', 'minyak_goreng', 'nasi', 'pepaya', 'pisang', 'rendang', 'roti', 'sambal', 'santan', 'sate', 'sawi', 'selada', 'semangka', 'soto', 'susu_uht', 'tahu', 'taoge', 'telur_ceplok', 'telur_omelet', 'telur_rebus', 'tempe', 'teri', 'terong', 'tomat', 'udang', 'wortel']
+
+roboflow:
+  workspace: test-evbym
+  project: dataset-mbg-tdmuu-owo8l
+  version: 1
+  license: CC BY 4.0
+  url: https://app.roboflow.com/test-evbym/dataset-mbg-tdmuu-owo8l/1

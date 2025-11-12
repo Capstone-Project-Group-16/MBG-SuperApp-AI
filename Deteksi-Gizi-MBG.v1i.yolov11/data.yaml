@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 49
+names: ['ayam', 'ayam_katsu', 'ayam_kecap', 'bakso', 'buah_anggur', 'buah_anggur_hijau', 'buah_apel', 'buah_duku', 'buah_jeruk', 'buah_melon', 'buah_pisang', 'buah_sawo', 'buah_semangka', 'buah_stroberi', 'buncis', 'kacang', 'kentang_goreng', 'kentang_rebus', 'kol', 'labu', 'lumpia', 'makaroni', 'mie', 'nasi_kuning', 'nasi_liwet', 'nasi_putih', 'pakcoi', 'pangsit', 'sayur_capcay', 'sayur_jagung', 'sayur_kacang', 'sayur_ketimun', 'sayur_wortel_kacang', 'sayur_wortel_kacang_tempe', 'sayur_wortel_kol', 'siomay', 'susu', 'tahu', 'tahu_bacem', 'tahu_putih', 'telur', 'telur_arik', 'telur_bali', 'telur_dadar', 'telur_rebus', 'tempe', 'tempe_orek', 'tomat', 'wortel']
+
+roboflow:
+  workspace: test-yr6b8
+  project: deteksi-gizi-mbg-nd5og-vlxqo
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/test-yr6b8/deteksi-gizi-mbg-nd5og-vlxqo/dataset/1

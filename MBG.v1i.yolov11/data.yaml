@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 7
+names: ['drinks', 'meat', 'nuggets', 'rice', 'sauces', 'soup', 'vegetables']
+
+roboflow:
+  workspace: test-yr6b8
+  project: mbg-wwyal-a9tkb
+  version: 1
+  license: MIT
+  url: https://universe.roboflow.com/test-yr6b8/mbg-wwyal-a9tkb/dataset/1

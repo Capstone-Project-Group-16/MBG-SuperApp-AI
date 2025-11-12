@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 29
+names: ['Apel', 'Ayam Goreng', 'Bakso', 'Biskuit Choco Chips', 'Burger', 'Capcay', 'Donat', 'Ikan Goreng', 'Kentang Goreng', 'Kiwi', 'Mie Goreng', 'Nanas', 'Nasi Goreng', 'Nasi Putih', 'Nugget', 'Pempek', 'Pisang', 'Pizza', 'Rendang Sapi', 'Sate', 'Spaghetti', 'Steak', 'Stroberi', 'Tahu Goreng', 'Telur Goreng', 'Telur Rebus', 'Tempe Goreng', 'Terong Balado', 'Tumis Kangkung']
+
+roboflow:
+  workspace: test-evbym
+  project: indonesian-food-cd2d4-x6u7d
+  version: 1
+  license: CC BY 4.0
+  url: https://app.roboflow.com/test-evbym/indonesian-food-cd2d4-x6u7d/1
