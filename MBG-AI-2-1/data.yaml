@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 51
+names: ['acar biasa', 'acar mayo', 'ayam bakar', 'ayam goreng', 'ayam kecap', 'ayam krispi', 'ayam suwir', 'bakso', 'buah anggur', 'buah apel', 'buah jeruk', 'buah kelengkeng', 'buah melon', 'buah naga', 'buah pepaya', 'buah pisang', 'buah salak', 'buah semangka', 'buah strawberry', 'burger', 'cah kangkung', 'cah sayur', 'katsu', 'kemangi', 'kentang goreng', 'keripik tempe', 'lele goreng', 'mie', 'nasi goreng', 'nasi kuning', 'nasi putih', 'nugget', 'olahan daging sapi', 'sayur bayam', 'sayur pakcoy', 'sayur sop', 'sayur tumis', 'selada air', 'susu', 'tahu', 'tahu bacem', 'tahu goreng', 'telur goreng', 'telur kecap', 'telur rebus', 'tempe bacem', 'tempe goreng', 'tempe orek', 'timun', 'tomat', 'tray mbg']
+
+roboflow:
+  workspace: test-yr6b8
+  project: mbg-ai-2-n6t1g-bovds
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/test-yr6b8/mbg-ai-2-n6t1g-bovds/dataset/1
